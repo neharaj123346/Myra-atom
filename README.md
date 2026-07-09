@@ -11,30 +11,40 @@
 
 ---
 
-### 🌡️ Enterprise-Grade Environmental Analytics
-Welcome to the future of environmental analytics! The **Atmos Dashboard** is a high-utility, cyber-neon inspired web application designed for real-time environmental telemetry monitoring. It visualizes critical data streams to make tracking environmental changes intuitive and responsive.
+## 📌 Table of Contents
+* [Overview & Concept](#-overview--concept)
+* [How It Works](#-how-it-works)
+* [Key Features](#-key-features)
+* [Architecture & Technologies](#-architecture--technologies)
+* [Authors & Project Team](#-authors--project-team)
+* [License](#-license)
+
+---
+
+## 🔍 Overview & Concept
+
+The **Atmos Dashboard** is a high-utility, cyber-neon inspired web application designed for real-time environmental data monitoring. 🌡️ It visualizes critical data streams to make tracking environmental changes intuitive and responsive.
 
 ---
 
 ## ⚙️ How It Works
 
-1. **Hardware Telemetry:** An ESP32 microcontroller network captures ambient environmental data using IR sensors and high-sensitivity photodiodes.
-2. **Cloud Persistence:** Telemetry is pushed instantly to the **Firebase Realtime Database** over WebSockets.
-3. **Responsive Visualizations:** The frontend dashboard consumes the live data, plotting it on smooth, interactive **Chart.js** line and bar graphs.
-4. **History & Archives:** A robust session-based history viewer separates active data streams from historical records.
+1. **Hardware Telemetry:** Connected securely to an **ESP32** network, this dashboard ingests live telemetry data from IR sensors and photodiodes.
+2. **Cloud Persistence:** All data is persisted securely via the **Firebase Realtime Database**, allowing for session-based logging and extensive historical analysis.
+3. **Dynamic Visualizations:** Watch the data dance in real-time using buttery-smooth **Chart.js** graphs!
+4. **Multi-View Architecture:** Features a robust Login system separating the live Dashboard from the History archives.
 
 ---
 
 ## ✨ Key Features
-
-* 📡 **Real-Time Data Streaming:** High-frequency WebSocket updates from the ESP32 array directly to your screen.
-* 🎨 **Cyber-Neon Design:** A sleek, dark-themed UI built for command-center-like visibility.
-* 📈 **Interactive Graphs:** Dynamic Chart.js integration featuring zoom, tooltips, and real-time panning.
+* 📡 **WebSocket Streaming:** Zero latency telemetry from local hardware.
+* 🎨 **Cyber-Neon Aesthetic:** A UI that looks as good as the data it processes!
+* ☁️ **Cloud Persistence:** Never lose a single data point.
 * 🔒 **Role & View Security:** Access control separates user login, live telemetry tracking, and the historical archives.
 
 ---
 
-## 🛠️ Tech Stack & Architecture
+## 🛠️ Architecture & Technologies
 
 * **Hardware Node:** ESP32 Microcontroller, Photodiodes, Infrared Sensors, Wi-Fi Transceiver.
 * **Firmware:** C++ (Arduino IDE with Firebase ESP Client libraries).
@@ -43,7 +53,7 @@ Welcome to the future of environmental analytics! The **Atmos Dashboard** is a h
 
 ---
 
-## ✍️ Authors & Team
+## ✍️ Authors & Project Team
 * **Neha Raj** - Lead Frontend Developer & System Integration
 * **Ashwin Suresh** - ECE Project Collaborator
 
